@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowRec</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">FlowRec</a>
+      <nav class="nav" aria-label="primary">
+        <a href="#features">Features</a>
+        <a href="#Testimonials">Testimonials</a>
+        <a href="#Pricing">Pricing</a>
+        <a class="btn btn-outline" href="#signup">Sign up</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Make better chioces with smart recommendations</h1>
+          <p class="lead">Personalized recommendations that helps users find the right product, content, or action - fast. Plug in, tune, and ship.</p>
+          <p class="cta-row">
+            <a class="btn btn-primary" href="#signup">Get started</a>
+            <a class="btn btn-ghost" href="#features">Learn more</a>
+          </p>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <div class="mock-card"><img src="image/hero.jpg" alt="FlowRec dashboard showing personalized recommendations and engagement metrics"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="mock-card">
+              <img src="image/personalized.jpg" alt="">
+            </div>
+            <h3>Personalized</h3>
+            <p>Tailor recommendations to each user with simple configuration and powerful defaults.</p>
+          </article>
+          <article class="feature">
+            <div class="mock-card">
+              <img src="image/fastapi.jpg" alt="">
+            </div>
+            <h3>Fast integration</h3>
+            <p>Minimal setup — drop in a script or API call and you're ready to go.</p>
+          </article>
+          <article class="feature">
+            <div class="mock-card">
+              <img src="image/shield.jpg" alt="">
+            </div>
+            <h3>Privacy-first</h3>
+            <p>Built with privacy in mind — flexible data policies and safe defaults.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="Testimonials" class="testimonials">
+      <div class="container">
+        <h2>What our users say</h2>
+        <blockquote>
+          "We increased engagement by 37% after integrating the recommendations engine. Easy to use and highly configurable."
+          <cite>— Alex Doe, Product</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="Pricing" class="pricing">
+      <div class="container">
+        <h2>Pricing</h2>
+        <p>Start free — scale as you grow. No surprises.</p>
+        <div class="pricing-grid">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="price">$0<span>/month</span></p>
+            <ul>
+              <li>Basic recommendations</li>
+              <li>Community support</li>
+            </ul>
+            <a class="btn btn-outline" href="#signup">Start free</a>
+          </div>
+          <div class="plan popular">
+            <h3>Pro</h3>
+            <p class="price">$49<span>/month</span></p>
+            <ul>
+              <li>Advanced personalization</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn-primary" href="#signup">Get Pro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="signup" class="signup">
+      <div class="container">
+        <h2>Ready to try it</h2>
+        <form class="signup-form" action="#" onsubmit="event.preventDefault(); alert('Thanks-signup stub');">
+          <input type="email" name="email" placeholder="your email" required>
+          <button class="btn btn-primary" type="submit">Get started</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> FlowRec — Built with care.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
